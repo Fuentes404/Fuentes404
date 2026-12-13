@@ -16,7 +16,7 @@
 
 Soy estudiante de Analista Programador Computacional. Me interesa crear programas, sistemas y proyectos didácticos. La creatividad y el interés por la arquitectura de datos son mi fuerte.
 
-## ▍Conocimientos
+## Conocimientos
 
 | Área | Descripción |
 |---|---|
@@ -26,13 +26,13 @@ Soy estudiante de Analista Programador Computacional. Me interesa crear programa
 | **Modelado de bases de datos relacionales** | Diseño de modelos entidad-relación, normalización y definición de esquemas. |
 | **AWS Cloud** | Conceptos y servicios fundamentales de computación en la nube. |
 
-## ▍Certificaciones
+## Certificaciones
 
 | | Certificación | Entidad | Verificación |
 |:-:|---|---|:-:|
 | 🐍 | **PCEP** · Certified Entry-Level Python Programmer | OpenEDG Python Institute | [OpenEDG](https://verify.openedg.org/?id=d7KT.5kZu.swmn) · [Credly](https://www.credly.com/badges/e0775396-d3e6-45e0-bd64-2595a3bcf61e/public_url) |
 
-## ▍Repositorios destacados
+## Repositorios destacados
 
 <table>
   <tr>
@@ -54,7 +54,7 @@ Soy estudiante de Analista Programador Computacional. Me interesa crear programa
   </tr>
 </table>
 
-## ▍Repositorios terminados
+## Repositorios terminados
 
 | Repositorio | Descripción | Stack |
 |---|---|---|
@@ -62,5 +62,6 @@ Soy estudiante de Analista Programador Computacional. Me interesa crear programa
 | [Bases-de-Datos-Proyectos-Educacionales](https://github.com/Fuentes404/Bases-de-Datos-Proyectos-Educacionales) | Proyectos educacionales de diseño y modelado de bases de datos. | SQL |
 | [Proyecto-Educacional-Biblioteca](https://github.com/Fuentes404/Proyecto-Educacional-Biblioteca) | Sistema educacional de gestión de una biblioteca. | JAVA |
 | [Proyecto-educacional-BD-Caso-ANFP](https://github.com/Fuentes404/Proyecto-educacional-BD-Caso-ANFP) | Caso de base de datos ANFP. | SQL |
+| [Consultas-BD-Proyectos-educacionales](https://github.com/Fuentes404/Consultas-BD-Proyectos-educacionales) | Consultas SQL aplicadas a proyectos educacionales de bases de datos. | SQL |
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:30363d,100:0d1117&height=100&section=footer" width="100%" alt="footer"/>
