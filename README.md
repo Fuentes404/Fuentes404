@@ -63,5 +63,6 @@ Soy estudiante de Analista Programador Computacional. Me interesa crear programa
 | [Proyecto-Educacional-Biblioteca](https://github.com/Fuentes404/Proyecto-Educacional-Biblioteca) | Sistema educacional de gestión de una biblioteca. | JAVA |
 | [Proyecto-educacional-BD-Caso-ANFP](https://github.com/Fuentes404/Proyecto-educacional-BD-Caso-ANFP) | Caso de base de datos ANFP. | SQL |
 | [Consultas-BD-Proyectos-educacionales](https://github.com/Fuentes404/Consultas-BD-Proyectos-educacionales) | Consultas SQL aplicadas a proyectos educacionales de bases de datos. | SQL |
+| [Proyecto-educacional-CBD-caso-PANGOPLIN](https://github.com/Fuentes404/Proyecto-educacional-CBD-caso-PANGOPLIN) | Caso de base de datos PANGOPLIN. | SQL |
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:30363d,100:0d1117&height=100&section=footer" width="100%" alt="footer"/>
